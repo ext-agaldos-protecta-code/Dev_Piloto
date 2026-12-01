@@ -31,3 +31,4 @@ La aplicacion responde en `/` y `/health`.
 No almacenar credenciales en el repositorio. Este ejemplo copia los archivos publicados al directorio configurado y conserva archivos que ya existan allí; validar el procedimiento de respaldo y recuperacion antes de usarlo con datos o trafico real.
 
 Prueba Sonar
+Prueba Sonar 1
