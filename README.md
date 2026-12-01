@@ -32,4 +32,3 @@ No almacenar credenciales en el repositorio. Este ejemplo copia los archivos pub
 
 Prueba Sonar
 Prueba Sonar 1
-Prueba Sonar 2
