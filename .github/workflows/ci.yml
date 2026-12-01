@@ -1,11 +1,14 @@
 name: CI - Orquestacion
 
 on:
-  push:
-    branches: [main, dev]
   pull_request:
-    branches: [main, dev]
-  workflow_dispatch:
+    branches: [main]
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
