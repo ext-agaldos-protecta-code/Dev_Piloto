@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="src/PilotoVidaLey/PilotoVidaLey.csproj" />
   <Project Path="tests/PilotoVidaLey.Tests/PilotoVidaLey.Tests.csproj" />
+
+<!-- test execution test -->
 </Solution>
